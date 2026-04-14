@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Reflection Video — Slide Deck</title>
+<style>
+  html,body{margin:0;height:100%;font-family:"Helvetica Neue",Arial,sans-serif;background:#111;color:#fff;overflow:hidden;}
+  iframe{width:100vw;height:100vh;border:0;display:block;}
+  .nav{position:fixed;bottom:14px;left:50%;transform:translateX(-50%);background:rgba(0,0,0,.55);padding:8px 14px;border-radius:999px;display:flex;gap:10px;align-items:center;font-size:14px;z-index:10;}
+  .nav button{background:#5bc0be;color:#0b132b;border:0;padding:6px 12px;border-radius:6px;font-weight:600;cursor:pointer;}
+  .nav button:disabled{opacity:.4;cursor:default;}
+  .nav span{opacity:.8;}
+</style>
+</head>
+<body>
+<iframe id="f" src="slide1.html"></iframe>
+<div class="nav">
+  <button id="prev">◀ Prev</button>
+  <span id="lbl">1 / 5</span>
+  <button id="next">Next ▶</button>
+</div>
+<script>
+  const slides=['slide1.html','slide2.html','slide3.html','slide4.html','slide5.html'];
+  let i=0;
+  const f=document.getElementById('f'),lbl=document.getElementById('lbl'),
+    prev=document.getElementById('prev'),next=document.getElementById('next');
+  function render(){f.src=slides[i];lbl.textContent=(i+1)+' / '+slides.length;
+    prev.disabled=i===0;next.disabled=i===slides.length-1;}
+  prev.onclick=()=>{if(i>0){i--;render();}};
+  next.onclick=()=>{if(i<slides.length-1){i++;render();}};
+  document.addEventListener('keydown',e=>{
+    if(e.key==='ArrowRight'||e.key===' ')next.click();
+    if(e.key==='ArrowLeft')prev.click();
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+# Ignore everything at the root
+/*
+
+# Except these
+!.gitignore
+!reflection_video/

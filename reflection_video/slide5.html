@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Slide 5 — Challenges &amp; Takeaways</title>
+<style>
+  html,body{margin:0;height:100%;font-family:"Helvetica Neue",Arial,sans-serif;background:linear-gradient(135deg,#f7f9fc 0%,#e0f2f1 100%);color:#1c2541;}
+  .slide{width:100vw;height:100vh;display:flex;flex-direction:column;padding:7vh 8vw;box-sizing:border-box;}
+  .eyebrow{letter-spacing:.3em;font-size:1rem;color:#2a9d8f;text-transform:uppercase;margin-bottom:.6rem;}
+  h1{font-size:3.4rem;margin:0 0 1.8rem;font-weight:700;line-height:1.1;}
+  .row{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1.6rem;flex:1;}
+  .box{background:white;border-radius:18px;padding:1.8rem;box-shadow:0 10px 24px rgba(42,157,143,.12);display:flex;flex-direction:column;}
+  .label{font-size:.85rem;letter-spacing:.25em;text-transform:uppercase;color:#2a9d8f;margin-bottom:.6rem;}
+  .box h2{margin:0 0 .7rem;font-size:1.5rem;}
+  .box p{margin:0;font-size:1.1rem;line-height:1.5;color:#3a506b;}
+  .box.challenge{border-top:6px solid #e76f51;}
+  .box.love{border-top:6px solid #2a9d8f;}
+  .box.change{border-top:6px solid #f4a261;}
+  .closing{margin-top:1.8rem;font-size:1.6rem;line-height:1.4;text-align:center;color:#1c2541;}
+  .closing em{color:#2a9d8f;font-style:normal;font-weight:700;}
+  .dots{position:absolute;bottom:3vh;left:50%;transform:translateX(-50%);display:flex;gap:10px;}
+  .dots span{width:10px;height:10px;border-radius:50%;background:#cdd6f4;}
+  .dots span.active{background:#2a9d8f;}
+</style>
+</head>
+<body>
+<div class="slide">
+  <div class="eyebrow">Challenges · Highlights · What I'd change</div>
+  <h1>What sticks with me</h1>
+  <div class="row">
+    <div class="box challenge"><div class="label">Hardest</div><h2>Resisting "just build it"</h2><p>My engineering instinct was to implement first. Sketching felt slow — but it cut far more rework than it cost.</p></div>
+    <div class="box love"><div class="label">Favorite</div><h2>Embeddings became a place</h2><p>Abstract CLIP vectors turned into a browsable space. Watching someone hover a point and recognise a neighbourhood was the payoff.</p></div>
+    <div class="box change"><div class="label">What I'd change</div><h2>Evaluate earlier</h2><p>Show rough views to real users in week 4, not week 11. The eval readings convinced me that small studies beat late polish.</p></div>
+  </div>
+  <div class="closing">Vis isn't a chart I pick — it's a <em>design conversation</em> between data, task, and the person doing the looking.</div>
+</div>
+<div class="dots"><span></span><span></span><span></span><span></span><span class="active"></span></div>
+</body>
+</html>

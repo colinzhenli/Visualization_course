@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Slide 2 — Designing Visualizations</title>
+<style>
+  html,body{margin:0;height:100%;font-family:"Helvetica Neue",Arial,sans-serif;background:#f7f9fc;color:#1c2541;}
+  .slide{width:100vw;height:100vh;display:flex;flex-direction:column;padding:7vh 8vw;box-sizing:border-box;}
+  .eyebrow{letter-spacing:.3em;font-size:1rem;color:#5bc0be;text-transform:uppercase;margin-bottom:.6rem;}
+  h1{font-size:3.4rem;margin:0 0 2rem;font-weight:700;line-height:1.1;}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;flex:1;}
+  .card{background:white;border-radius:18px;padding:2rem 2.2rem;box-shadow:0 12px 32px rgba(28,37,65,.08);border-top:6px solid #5bc0be;}
+  .card h2{margin:0 0 .6rem;font-size:1.6rem;color:#1c2541;}
+  .card p{margin:0;font-size:1.2rem;line-height:1.45;color:#3a506b;}
+  .card.alt{border-top-color:#e76f51;}
+  .card.alt2{border-top-color:#2a9d8f;}
+  .card.alt3{border-top-color:#f4a261;}
+  .foot{margin-top:1.8rem;font-size:1.15rem;color:#3a506b;font-style:italic;}
+  .dots{position:absolute;bottom:3vh;left:50%;transform:translateX(-50%);display:flex;gap:10px;}
+  .dots span{width:10px;height:10px;border-radius:50%;background:#d0d6e1;}
+  .dots span.active{background:#5bc0be;}
+</style>
+</head>
+<body>
+<div class="slide">
+  <div class="eyebrow">What I learned · Part 1</div>
+  <h1>Start with <em>data</em> and <em>task</em>, not the chart</h1>
+  <div class="grid">
+    <div class="card"><h2>Data perspective</h2><p>Sketchable subsets, data types, structure — the chart is a consequence of the data, not the starting point.</p></div>
+    <div class="card alt"><h2>Task perspective</h2><p>What will a user <em>do</em> with the view? Search, compare, locate, explore? Task shapes encoding.</p></div>
+    <div class="card alt2"><h2>Bertin &amp; Semiotics</h2><p>Visual variables (position, size, hue, shape) are <em>choices</em> with perceptual consequences.</p></div>
+    <div class="card alt3"><h2>Representation matters</h2><p>Same data, different representation → different insight. Design is about trade-offs, not defaults.</p></div>
+  </div>
+  <div class="foot">Biggest mindset shift: visualization is a design discipline, not a plotting library.</div>
+</div>
+<div class="dots"><span></span><span class="active"></span><span></span><span></span><span></span></div>
+</body>
+</html>

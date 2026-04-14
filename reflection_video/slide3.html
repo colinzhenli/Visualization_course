@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Slide 3 — Sketching &amp; Design Thinking</title>
+<style>
+  html,body{margin:0;height:100%;font-family:"Helvetica Neue",Arial,sans-serif;background:#fff8f0;color:#1c2541;}
+  .slide{width:100vw;height:100vh;display:flex;flex-direction:column;padding:7vh 8vw;box-sizing:border-box;}
+  .eyebrow{letter-spacing:.3em;font-size:1rem;color:#e76f51;text-transform:uppercase;margin-bottom:.6rem;}
+  h1{font-size:3.4rem;margin:0 0 1.6rem;font-weight:700;line-height:1.1;}
+  .flow{display:flex;align-items:stretch;gap:1rem;flex:1;}
+  .step{flex:1;background:white;border-radius:16px;padding:1.6rem 1.6rem;box-shadow:0 10px 24px rgba(231,111,81,.12);display:flex;flex-direction:column;}
+  .num{font-size:2.2rem;color:#e76f51;font-weight:800;margin-bottom:.4rem;}
+  .step h2{margin:0 0 .5rem;font-size:1.3rem;}
+  .step p{margin:0;font-size:1.05rem;line-height:1.45;color:#3a506b;}
+  .arrow{display:flex;align-items:center;color:#e76f51;font-size:2rem;}
+  .quote{margin-top:1.6rem;font-size:1.4rem;line-height:1.4;color:#1c2541;border-left:5px solid #e76f51;padding-left:1.2rem;}
+  .quote em{color:#e76f51;}
+  .bottom{margin-top:1.4rem;display:grid;grid-template-columns:1.5fr 1fr;gap:1.6rem;align-items:center;}
+  .sketch{background:white;border-radius:14px;padding:.6rem;box-shadow:0 8px 20px rgba(231,111,81,.15);text-align:center;}
+  .sketch img{max-height:26vh;max-width:100%;border-radius:8px;display:block;margin:0 auto;}
+  .sketch .cap{font-size:.8rem;color:#7a8599;margin-top:.3rem;}
+  .dots{position:absolute;bottom:3vh;left:50%;transform:translateX(-50%);display:flex;gap:10px;}
+  .dots span{width:10px;height:10px;border-radius:50%;background:#d0d6e1;}
+  .dots span.active{background:#e76f51;}
+</style>
+</head>
+<body>
+<div class="slide">
+  <div class="eyebrow">What I learned · Part 2</div>
+  <h1>Sketch wide before you build narrow</h1>
+  <div class="flow">
+    <div class="step"><div class="num">01</div><h2>Sketchable subset</h2><p>Tiny, representative slice of the data — cheap to redraw.</p></div>
+    <div class="arrow">→</div>
+    <div class="step"><div class="num">02</div><h2>10 sketches</h2><p>Force divergence: ten different encodings for the same data.</p></div>
+    <div class="arrow">→</div>
+    <div class="step"><div class="num">03</div><h2>10 variations</h2><p>Pick promising ones and push on details, interaction, layout.</p></div>
+    <div class="arrow">→</div>
+    <div class="step"><div class="num">04</div><h2>Visual journal</h2><p>Daily looking trains the eye; patterns you see become designs you can try.</p></div>
+  </div>
+  <div class="bottom">
+    <div class="quote">Sketching felt slow — until I realised I was prototyping <em>ideas</em>, not pixels.</div>
+    <div class="sketch">
+      <img src="assets/slide06_img9.png" alt="One of our 10 data sketches — semantic clusters &amp; word shifts">
+      <div class="cap">One of our 10 data sketches — semantic clusters &amp; word shifts (project check-in, slide 6)</div>
+    </div>
+  </div>
+</div>
+<div class="dots"><span></span><span></span><span class="active"></span><span></span><span></span></div>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Slide 4 — Implementing &amp; Evaluating</title>
+<style>
+  html,body{margin:0;height:100%;font-family:"Helvetica Neue",Arial,sans-serif;background:#0b132b;color:#f5f7fa;}
+  .slide{width:100vw;height:100vh;display:flex;flex-direction:column;padding:7vh 8vw;box-sizing:border-box;}
+  .eyebrow{letter-spacing:.3em;font-size:1rem;color:#5bc0be;text-transform:uppercase;margin-bottom:.6rem;}
+  h1{font-size:3.2rem;margin:0 0 1.6rem;font-weight:700;line-height:1.1;}
+  .two{display:grid;grid-template-columns:1fr 1fr 1.1fr;gap:1.6rem;flex:1;}
+  .shot{background:#1c2541;border-radius:18px;padding:.8rem;display:flex;flex-direction:column;align-items:center;justify-content:center;border:1px solid #2c3e5a;}
+  .shot img{max-width:100%;max-height:60vh;border-radius:10px;background:white;}
+  .shot .cap{margin-top:.6rem;font-size:.85rem;color:#9aa5b1;text-align:center;line-height:1.35;}
+  .views{display:flex;flex-direction:column;gap:.9rem;}
+  .view{background:#1c2541;border-radius:14px;padding:1rem 1.2rem;border-left:5px solid #5bc0be;}
+  .view h3{margin:0 0 .2rem;font-size:1.15rem;color:#5bc0be;}
+  .view p{margin:0;font-size:1rem;line-height:1.45;color:#cdd6f4;}
+  .lesson{background:#1c2541;border-radius:18px;padding:1.8rem;display:flex;flex-direction:column;justify-content:center;border:1px solid #2c3e5a;}
+  .lesson h2{margin:0 0 .8rem;font-size:1.6rem;color:#f5f7fa;}
+  .lesson p{margin:0 0 .9rem;font-size:1.15rem;line-height:1.5;color:#cdd6f4;}
+  .tag{display:inline-block;background:#5bc0be;color:#0b132b;padding:.2rem .7rem;border-radius:999px;font-size:.85rem;font-weight:600;margin-right:.4rem;margin-top:.4rem;}
+  .dots{position:absolute;bottom:3vh;left:50%;transform:translateX(-50%);display:flex;gap:10px;}
+  .dots span{width:10px;height:10px;border-radius:50%;background:#2c3e5a;}
+  .dots span.active{background:#5bc0be;}
+</style>
+</head>
+<body>
+<div class="slide">
+  <div class="eyebrow">What I learned · Part 3</div>
+  <h1>Linked views &amp; interaction did the heavy lifting</h1>
+  <div class="two">
+    <div class="views">
+      <div class="view"><h3>View 1 — 3D embedding space</h3><p>Navigate the shape cloud in Three.js/WebGL.</p></div>
+      <div class="view"><h3>View 2 — 2D projection</h3><p>PCA / t-SNE / UMAP with iteration playback.</p></div>
+      <div class="view"><h3>View 3 — Neighbor sub-space</h3><p>Click a point → see its semantic neighbors.</p></div>
+      <div class="view"><h3>Interactions</h3><p>Click to browse · switch projection method · text-search neighbors via CLIP.</p></div>
+    </div>
+    <div class="lesson">
+      <h2>The real lesson</h2>
+      <p>No single chart answered our question. <em>Coordinated</em> views plus interaction turned opaque 3D embedding vectors into a space a person can actually explore.</p>
+      <p>Week 12 on empirical studies reframed how I judge a view: not "does it look good" but <em>what can a user do and learn with it?</em></p>
+      <div><span class="tag">Vue</span><span class="tag">Three.js</span><span class="tag">D3</span><span class="tag">CLIP</span><span class="tag">Objaverse</span></div>
+    </div>
+    <div class="shot">
+      <img src="assets/slide13_img1.png" alt="Final visualization — 2D projection view with neighbor shapes">
+      <div class="cap">Final build — View 2 (2D projection, neighbor shapes panel). From our project check-in deck, slide 13.</div>
+    </div>
+  </div>
+</div>
+<div class="dots"><span></span><span></span><span></span><span class="active"></span><span></span></div>
+</body>
+</html>
